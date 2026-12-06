@@ -1,4 +1,4 @@
-# 📱 android-nettools v1.0
+# 📱 NetTools (Android)
 
 Utilitário leve, portátil e 100% nativo para Android com ferramentas essenciais de diagnóstico de rede diretamente no bolso — sem anúncios, sem rastreadores e sem dependências externas.
 
